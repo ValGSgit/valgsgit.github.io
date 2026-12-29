@@ -10,8 +10,9 @@ Visit the live portfolio at: [https://valgsgit.github.io](https://valgsgit.githu
 ## ✨ Highlights
 
 - 🎓 **42 Common Core Graduate** - Completed the full curriculum, now continuing into 42 Advanced
+- 💼 **Former intern at UNIQA Insurance Group** - AI products, summer 2026
 - 🏆 **Hackathon Podium** - 2nd place, Insurance Track, Zero One Supercomputing Hackathon
-- 💼 **Open to full-time from October 2026**
+- 🎯 **Open to full-time from February 2027**
 - 🌍 **Multilingual** - Fluent in English and Spanish, working knowledge of German and Italian
 - 📍 **Vienna-based** - Open to remote opportunities
 
@@ -60,13 +61,13 @@ Visit the live portfolio at: [https://valgsgit.github.io](https://valgsgit.githu
 
 ## 💼 Projects Featured
 
-1. **PromptCorn** - Zero One Supercomputing Hackathon submission (2nd place, Insurance Track)
-2. **ft_transcendence** - Full-stack team web application (42 Common Core capstone)
-3. **42CC** - Complete C programming curriculum
-4. **webserv** - Custom HTTP server implementation
-5. **Minishell** - Unix shell implementation
-6. **Veltara** - Online world game built in TypeScript
-7. **PISSM** - Personal system tools in Fortran
+1. **Conversion Coach** - Zero One Supercomputing Hackathon (2nd place, Insurance Track)
+2. **KYC Form Pre-filler** - Document reader for bank questionnaires
+3. **GreenOps Orchestrator** - Carbon-aware planning of cloud jobs
+4. **AlpacaParty** - Full-stack team web application (42 Common Core final project)
+5. **ReorgLife** - Private life tracker for the phone
+6. **webserv** - HTTP server in C++
+7. **42 Curriculum** - Common Core and Advanced projects
 
 ## 📱 Responsive Design
 
@@ -86,7 +87,7 @@ To view the site locally:
 
 - **GitHub**: [ValGSgit](https://github.com/ValGSgit)
 - **LinkedIn**: [valentinogs](https://linkedin.com/in/valentinogs)
-- **Email**: contact@valgs.dev
+- **Email**: valentinogsusini@gmail.com
 
 ## 📄 License
 

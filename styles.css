@@ -969,7 +969,7 @@ section {
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 350px), 1fr));
     gap: 2rem;
     margin-top: 3rem;
 }
@@ -1386,7 +1386,11 @@ section {
     }
     
     .projects-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .project-header {
+        flex-wrap: wrap;
     }
     
     .skills-grid {
